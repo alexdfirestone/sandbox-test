@@ -1,0 +1,17 @@
+ticker,name,sector,market_cap_billions,employees,hq_city,founded
+AAPL,Apple Inc,Technology,2890,164000,Cupertino,1976
+MSFT,Microsoft Corporation,Technology,2780,221000,Redmond,1975
+GOOGL,Alphabet Inc,Technology,1750,182000,Mountain View,1998
+AMZN,Amazon.com Inc,Consumer Cyclical,1580,1540000,Seattle,1994
+NVDA,NVIDIA Corporation,Technology,1200,26000,Santa Clara,1993
+META,Meta Platforms Inc,Technology,890,67000,Menlo Park,2004
+TSLA,Tesla Inc,Consumer Cyclical,785,128000,Austin,2003
+JPM,JPMorgan Chase & Co,Financial Services,490,293000,New York,1799
+JNJ,Johnson & Johnson,Healthcare,385,152000,New Brunswick,1886
+V,Visa Inc,Financial Services,520,26500,San Francisco,1958
+WMT,Walmart Inc,Consumer Defensive,425,2100000,Bentonville,1962
+UNH,UnitedHealth Group,Healthcare,475,400000,Minnetonka,1977
+HD,Home Depot Inc,Consumer Cyclical,325,475000,Atlanta,1978
+PG,Procter & Gamble Co,Consumer Defensive,365,107000,Cincinnati,1837
+MA,Mastercard Inc,Financial Services,380,29900,Purchase,1966
+
